@@ -1,0 +1,11 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Lobster+Two:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<title>Wieża smaku</title></head><body><div class="markiza"></div>
+<header><a class="logo" id="strona" target="_blank" rel="noopener" aria-label="Strona pizzerii"><img src="img/logo.svg" alt="Logo pizzerii"></a><button id="motyw" class="pill" aria-label="Zmień tryb jasny lub ciemny">🌙</button></header>
+<main><section><h1>Zbuduj wieżę, zanim dojedzie pizza</h1>
+<p>Stuknij, żeby położyć pudełko. Ułóż <b>12 pięter</b>, a wyślemy Ci kupon: <b id="nagroda"></b> przy następnym zamówieniu.</p>
+<form id="form" hidden><input id="email" type="email" required placeholder="Twój e-mail" aria-label="Twój e-mail">
+<label><input id="zgoda" type="checkbox" required> Akceptuję <a href="regulamin.html" target="_blank">regulamin</a> i <a href="prywatnosc.html" target="_blank">politykę prywatności</a></label><button id="wyslij">Wyślij mi kupon</button></form>
+<p id="info" role="status"></p></section>
+<section id="plansza"><div id="wynik">0 / 12</div><button id="start">Zaczynam układać</button></section></main>
+<footer><a class="pill" data-s="instagram">Instagram</a><a class="pill" data-s="facebook">Facebook</a><a class="pill" data-s="tiktok">TikTok</a><a href="regulamin.html">Regulamin</a><a href="prywatnosc.html">Prywatność</a></footer>
+<script src="config.js"></script><script src="game.js"></script><script src="app.js"></script></body></html>

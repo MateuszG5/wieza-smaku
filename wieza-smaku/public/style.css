@@ -1,0 +1,20 @@
+:root{--bg:#fff3dc;--card:#fffaf0;--ink:#2b1710;--red:#b3261e;--green:#2f5d3a;--crust:#e2a44f}
+[data-theme=dark]{--bg:#22130e;--card:#311d15;--ink:#ffeacb;--red:#e0553f;--green:#8fbf86;--crust:#d99a47}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Karla,system-ui,sans-serif;transition:background .4s,color .4s;padding-bottom:env(safe-area-inset-bottom)}
+.markiza{height:34px;background:repeating-linear-gradient(90deg,var(--red) 0 36px,#fff6e6 36px 72px);mask:radial-gradient(18px at 18px 16px,#000 98%,#0000) 0 0/36px 100%,linear-gradient(#000 0 0) top/100% 16px no-repeat}
+header,main,footer{max-width:980px;margin:auto;padding:14px 20px}header{display:flex;justify-content:space-between;align-items:center}
+h1,h2,.logo{font-family:'Lobster Two',cursive;line-height:1.1}h1{font-size:clamp(2.4rem,6vw,4rem);margin:.2em 0;color:var(--red)}
+main{display:grid;gap:28px;align-items:center}@media(min-width:760px){main{grid-template-columns:1fr 420px}}
+.logo img{display:block;width:64px;height:64px;border-radius:50%}
+button,.pill{font:700 1rem Karla,sans-serif;border:0;border-radius:40px;padding:13px 24px;background:var(--red);color:#fff8ea;cursor:pointer;text-decoration:none;display:inline-block;transition:transform .15s,box-shadow .2s}
+button:hover,.pill:hover{transform:translateY(-2px);box-shadow:0 8px 18px #0003}button:active,.pill:active{transform:scale(.94)}:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.pill{background:var(--card);color:var(--ink);padding:9px 16px;border:2px solid var(--crust)}
+#plansza{background:var(--card);border-radius:180px 180px 24px 24px;border:10px solid var(--crust);height:min(540px,70vh);position:relative;overflow:hidden;touch-action:manipulation;cursor:pointer;user-select:none}
+.box{position:absolute;height:30px;border-radius:5px;background:linear-gradient(#f4d6a0,#d9a45c);border-bottom:5px solid #9a6428;transform:translateX(-50%)}
+.box::after{content:'';position:absolute;inset:7px 30%;border-radius:9px;background:var(--red)}
+#wynik{position:absolute;top:44px;width:100%;text-align:center;font:700 2.4rem 'Lobster Two';z-index:2}
+#start{position:absolute;left:50%;top:45%;translate:-50%;z-index:3;white-space:nowrap}
+form{display:grid;gap:10px;margin-top:14px}input{font:inherit;padding:12px 16px;border-radius:14px;border:2px solid var(--crust);background:var(--card);color:var(--ink);width:100%}input[type=checkbox]{width:auto}
+[hidden]{display:none!important}.fx{position:fixed;pointer-events:none;font-size:26px;z-index:9}
+footer{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
